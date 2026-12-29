@@ -21,7 +21,7 @@
     "@clerk/clerk-js": "^6.50.6",
     "highlight.js": "^11.13.0",
     "inngest": "^4.28.1",
-    "marked": "^18.4.2",
+    "marked": "^18.4.4",
     "mongodb": "^7.10.1"
   }
 }
